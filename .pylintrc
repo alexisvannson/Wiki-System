@@ -1,0 +1,15 @@
+[MASTER]
+ignore=.venv,venv,env,ENV,dist,build
+
+[MESSAGES CONTROL]
+disable=C0111,C0103,R0903,W0212,C0301
+
+[FORMAT]
+max-line-length=120
+
+[BASIC]
+good-names=i,j,k,id,db,pk,e
+
+[DESIGN]
+max-args=7
+max-attributes=10
